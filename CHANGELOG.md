@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented in this file.
 
+## [v4.1.1](https://github.com/Pon57/HunkMark/compare/v4.1.0...v4.1.1) - 2026-12-11
+
+### Dependency Updates
+- chore(deps): update actions/setup-node action to v7.2.0 by @renovate[bot] in https://github.com/Pon57/HunkMark/pull/103
+
 ## [v4.1.0](https://github.com/Pon57/HunkMark/compare/v4.0.4...v4.1.0) - 2026-11-26
 
 ### General Changes
